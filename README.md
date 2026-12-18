@@ -164,6 +164,11 @@ Self-hostable, transparent, and vendor-independent open-source AI gateways, reve
     *📜 License: Apache-2.0*  
     Uses local vector embeddings rather than slow LLM classifier calls to route prompts to specialized handlers, distinct models, or guardrails within milliseconds.
 
+20. **[ai-panel](https://github.com/ai-dashboad/ai-panel)** [![GitHub_Stars](https://img.shields.io/github/stars/ai-dashboad/ai-panel?style=social&color=white)](https://github.com/ai-dashboad/ai-panel/stargazers)  
+    🧩 **MIT-licensed, self-hosted AI API gateway and token relay written in Go and React.**  
+    *📜 License: MIT*  
+    OpenAI and Anthropic compatible, with cross-protocol conversion, multi-upstream key pools and automatic failover, RPM/TPM rate limits, and prepaid usage billing.
+
 ---
 
 ## 🏗️ Architectural Blueprint: Composing an AI Gateway Stack
